@@ -1,4 +1,4 @@
 HOWTO'S
 =======
 
-* [HOWTO - Create a bag]
+* [HOWTO - Create a bag](wiki/HOWTO---Create-a-Bag)
