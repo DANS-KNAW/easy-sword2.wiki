@@ -14,7 +14,7 @@ Steps
       * the document element is: `<files>`
       * the document element contains a `<file>` element for each file. This element has one mandatory attribute, 
         `filepath`, whose value is the path to the file relative to the bag base directory (so *including "data"*)
-      * each `file` element contains dublin core ore dcterms elements. A `dcterms:format` with the MIME type of the
+      * each `file` element contains dublin core or dcterms elements. A `dcterms:format` with the MIME type of the
         file.
 6. Update the checksums of the bag: `bag update my-dataset-bag`
 7. Check if it is valid: `bag verifyvalid my-dataset-bag`
