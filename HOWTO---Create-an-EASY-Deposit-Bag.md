@@ -1,6 +1,6 @@
 Prerequisites
 =============
-* [Library of Congress tools installed](wiki/HOWTO---Create-a-Bag)
+* [Library of Congress tools installed](HOWTO---Create-a-Bag)
 
 Steps
 =====
