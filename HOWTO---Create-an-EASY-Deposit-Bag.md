@@ -9,7 +9,7 @@ Steps
 3. `bag baginplace my-dataset-bag`
 4. Create a directory `metadata` in the base directory (`my-dataset-bag`)
 5. Add `dataset.xml` and `files.xml` to this directory
-   * `dataset.xml` must conform to the [DDM schema](https://easy.dans.knaw.nl/schemas/md/2015/12/)
+   * `dataset.xml` must conform to the [DDM schema](https://easy.dans.knaw.nl/schemas/md/2016/)
    * `files.xml` does not have a formal schema. It has the following informal schema:
       * the document element is: `<files>`
       * the document element contains a `<file>` element for each file. This element has one mandatory attribute, 
